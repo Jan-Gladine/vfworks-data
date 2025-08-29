@@ -1,0 +1,122 @@
+{
+    "_name": "metadata",
+    "_description": "tbd",
+    "_verbose": false,
+    "_GUID": "1e1b550f-1219-4e69-8cc6-ddf705a15761",
+    "_timestamp": "2025-08-29 15:29:35.670909",
+    "_specifications": [
+        {
+            "_name": "Environment temperature",
+            "_description": "Required operation temperature",
+            "_verbose": false,
+            "_GUID": "d9112781-64b3-47c3-a8cb-196ef82a3474",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_feature": "temperature",
+            "_status": "unknown",
+            "_type": "property_range",
+            "_value": {
+                "_name": "tbd",
+                "_description": "tbd",
+                "_verbose": false,
+                "_GUID": "287f2b67-9a63-4cd2-bd28-1ee0969201ce",
+                "_timestamp": "2025-08-29 15:29:35.672908",
+                "_valueMin": -10,
+                "_valueMax": 30,
+                "_granularity": 5
+            }
+        },
+        {
+            "_name": "operation speed",
+            "_description": "",
+            "_verbose": false,
+            "_GUID": "136dada7-1c95-43df-a545-40966c7cd618",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_feature": "velocityCommand",
+            "_status": "unknown",
+            "_type": "property_mean",
+            "_value": {
+                "_name": "tbd",
+                "_description": "tbd",
+                "_verbose": false,
+                "_GUID": "ccb5eea1-89db-466c-99e9-e65fa204c719",
+                "_timestamp": "2025-08-29 15:29:35.672908",
+                "_average": 100,
+                "_deviation": 0.5
+            }
+        },
+        {
+            "_name": "model certainty",
+            "_description": "",
+            "_verbose": false,
+            "_GUID": "1186056a-837b-4139-9506-20de47582fd7",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_feature": "Certainty",
+            "_status": "unknown",
+            "_type": "property_range",
+            "_value": {
+                "_name": "tbd",
+                "_description": "tbd",
+                "_verbose": false,
+                "_GUID": "32464331-65c2-4b5f-9d4b-d478d9c793c3",
+                "_timestamp": "2025-08-29 15:29:35.672908",
+                "_valueMin": 0.7,
+                "_valueMax": 1,
+                "_granularity": 10
+            }
+        }
+    ],
+    "_properties": [
+        {
+            "_name": "Power",
+            "_description": "Electrical power of the BLDC motor",
+            "_verbose": false,
+            "_GUID": "116cd1bf-d3b5-4cbc-8763-d4efb6bc1a90",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_domain": "ELECTRICAL",
+            "_unit": "Watt",
+            "_datatype": "float_64",
+            "_min": -50,
+            "_max": 100,
+            "_satisfies": []
+        },
+        {
+            "_name": "rpm",
+            "_description": "Rotational speed of the BLDC motor",
+            "_verbose": false,
+            "_GUID": "4d52f9b7-72f4-4608-a0d7-68ad0d69e4d6",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_domain": "MECHANICAL",
+            "_unit": "-",
+            "_datatype": "float_64",
+            "_min": 0,
+            "_max": 3000,
+            "_satisfies": []
+        },
+        {
+            "_name": "Anomaly",
+            "_description": "Classification of anomaly",
+            "_verbose": false,
+            "_GUID": "3f394893-ae69-43db-ad3d-4f53b5b6189c",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_domain": "None",
+            "_unit": "-",
+            "_datatype": "int_8",
+            "_min": 0,
+            "_max": 1,
+            "_satisfies": []
+        },
+        {
+            "_name": "AnomalyScore",
+            "_description": "Classification score of anomaly",
+            "_verbose": false,
+            "_GUID": "1f06ccba-aba4-48ee-a3fe-8ad0240515e9",
+            "_timestamp": "2025-08-29 15:29:29.351926",
+            "_domain": "None",
+            "_unit": "-",
+            "_datatype": "float_64",
+            "_min": -50,
+            "_max": 50,
+            "_satisfies": []
+        }
+    ]
+}
